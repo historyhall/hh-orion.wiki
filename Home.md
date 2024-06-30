@@ -2,7 +2,8 @@ Welcome to the hh-orion wiki!
 
 Road Map
 - Automated Backups
-- Search
+- Elastic Search
+- User registration
 
 Ideas and Concepts
 * Authors
