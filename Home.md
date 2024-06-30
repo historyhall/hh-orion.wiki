@@ -1,11 +1,19 @@
 Welcome to the hh-orion wiki!
 
-Road Map
-- Automated Backups
-- Elastic Search
-- User registration
+## Road Map
 
-Ideas and Concepts
+### Next
+* Automated Backups
+* User registration 
+
+### Future
+* Elastic search
+* Private documents
+
+### Unknown
+* AI research assistant 
+
+## Ideas and Concepts
 * Authors
   * Users should be able to request authorization to control authors
 
