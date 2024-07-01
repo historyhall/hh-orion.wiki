@@ -5,6 +5,7 @@ Welcome to the hh-orion wiki!
 ### Next
 * Automated Backups
 * User registration 
+* Map
 
 ### Future
 * Elastic search
