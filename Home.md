@@ -10,6 +10,7 @@ Welcome to the hh-orion wiki!
 ### Future
 * Elastic search
 * Private documents
+* Use tinymce text editor
 
 ### Unknown
 * AI research assistant 
