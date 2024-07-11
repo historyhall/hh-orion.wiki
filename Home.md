@@ -8,7 +8,6 @@ Welcome to the hh-orion wiki!
 * Map
 
 ### Future
-* Elastic search
 * Private documents
 * Use tinymce text editor
 
