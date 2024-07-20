@@ -10,6 +10,8 @@ Welcome to the hh-orion wiki!
 ### Future
 * Private documents
 * Use tinymce text editor
+* Plans and Subscriptions
+  * Plan page exists, but nothing is implemented yet
 
 ### Unknown
 * AI research assistant 
