@@ -2,16 +2,19 @@ Welcome to the hh-orion wiki!
 
 ## Road Map
 
-### Next
+### 1.0.0
 * Automated Backups
-* User registration 
-* Map
+* ~User registration~
+* ~Map~
 
-### Future
+### 2.0.0
 * Private documents
 * Use tinymce text editor
 * Plans and Subscriptions
   * Plan page exists, but nothing is implemented yet
+
+### 3.0.0
+* Report Feature (Inaccuracies, Copyright, poor quality content)
 
 ### Unknown
 * AI research assistant 
